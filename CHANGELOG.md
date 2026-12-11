@@ -14,3 +14,29 @@
 
 - Added Light, Dark, and System appearance options in **Answer modes**. Page Query saves the selection and follows the device theme in System mode.
 - This was the first version uploaded to this GitHub repository.
+
+## Earlier versions
+
+| Version | Changes | Archive |
+| --- | --- | --- |
+| v1.10.1 | Added separate answers for fully visible questions from one screenshot and skipped questions with cut-off choices. | [ZIP](Page-Query-v1.10.1.zip) |
+| v1.9.4 | Fixed the Varsity Tutors crop so it includes the full prompt and choices. | [ZIP](Page-Query-v1.9.4.zip) |
+| v1.9.3 | Added click-to-answer on both buttons and made screenshots the default with the relay connected. | [ZIP](Page-Query-v1.9.3.zip) |
+| v1.9.2 | Added a preview of the exact screenshot sent and made the screenshot retry button full width. | [ZIP](Page-Query-v1.9.2.zip) |
+| v1.9.1 | Improved detection of the full prompt and all choices, with a visible-tab screenshot if the crop cannot contain them. | [ZIP](Page-Query-v1.9.1.zip) |
+| v1.9.0 | Added screenshot support for graph and diagram questions and a three-second screenshot retry. | [ZIP](Page-Query-v1.9.0.zip) |
+| v1.8.4 | Added the installed version number to the bottom-right corner of the panel. | [ZIP](Page-Query-v1.8.4.zip) |
+| v1.8.3 | Improved lettered answer-choice detection and displayed the selected choice’s exact wording. | [ZIP](Page-Query-v1.8.3.zip) |
+| v1.8.2 | Fixed the relay error triggered by large model lists. | [ZIP](Page-Query-v1.8.2.zip) |
+| v1.8.1 | Fixed macOS certificate verification for ChatGPT sign-in and removed the sign-in code from the result URL. | [ZIP](Page-Query-v1.8.1.zip) |
+| v1.8.0 | Added a ChatGPT model picker and extended the on-device answer timeout. | [ZIP](Page-Query-v1.8.0.zip) |
+| v1.7.0 | Added sign-in with an existing ChatGPT account for eligible automatic answers. | [ZIP](Page-Query-v1.7.0.zip) |
+| v1.6.0 | Added an API-key relay for automatic OpenAI answers in the panel. | [ZIP](Page-Query-v1.6.0.zip) |
+| v1.5.0 | Included Assessment as the default, hover-to-answer, answer history, AP Classroom and Canvas layouts, and manual handoff to ChatGPT. | [ZIP](Page-Query-v1.5.0.zip) |
+
+For the first GitHub uploads, open the archived ZIP at the relevant commit
+[v1.10.2](https://github.com/ayeduhn1/page-query/blob/90d733d9b2ea7c433dce5f0d9c7702003dbf7b19/Page-Query-current.zip),
+[v1.10.3](https://github.com/ayeduhn1/page-query/blob/cf9c5ab1f7432b010e1ac803b17c7e61d248ef42/Page-Query-current.zip),
+or [v1.10.4](https://github.com/ayeduhn1/page-query/blob/55225d92530a06132ad813f3083dc1fe24a1ea6a/Page-Query-current.zip).
+
+Local ZIPs named v1.0 through v1.4 contain the same v1.5.0 build. A separate v1.10.0 archive was unavailable.

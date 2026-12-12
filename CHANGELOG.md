@@ -1,5 +1,9 @@
 # Page Query changelog
 
+## v1.10.8
+
+- The macOS relay launcher now starts the relay in the background and at login. Terminal can be closed after setup, and existing pairings and sign-ins are kept.
+
 ## v1.10.7
 
 - Automatic appearance now follows the active page’s light or dark background and responds when a site switches themes. Canvas and AP Classroom remain available in Settings.

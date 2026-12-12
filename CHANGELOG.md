@@ -1,5 +1,10 @@
 # Page Query changelog
 
+## v1.10.5
+
+- Added a blue AP Classroom theme and made the Page Query logo match the active theme.
+- Added Automatic appearance, which switches between AP Classroom and Canvas based on the active tab and follows the system theme elsewhere. Manual choices are saved.
+
 ## v1.10.4
 
 - Added a Canvas appearance theme with green buttons, blue links, and light backgrounds inspired by the Canvas interface.

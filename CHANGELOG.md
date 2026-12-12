@@ -1,5 +1,10 @@
 # Page Query changelog
 
+## v1.10.6
+
+- Simplified the side panel with clearer mode controls, a compact page header, and a consistent Answer button. Empty panels now show how to get started.
+- Grouped appearance, online answers, and on-device AI under Settings. The footer shows where Assessment answers come from.
+
 ## v1.10.5
 
 - Added a blue AP Classroom theme and made the Page Query logo match the active theme.

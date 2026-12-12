@@ -1,5 +1,9 @@
 # Page Query changelog
 
+## v1.10.7
+
+- Automatic appearance now follows the active page’s light or dark background and responds when a site switches themes. Canvas and AP Classroom remain available in Settings.
+
 ## v1.10.6
 
 - Simplified the side panel with clearer mode controls, a compact page header, and a consistent Answer button. Empty panels now show how to get started.

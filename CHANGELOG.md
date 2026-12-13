@@ -1,5 +1,9 @@
 # Page Query changelog
 
+## v1.11.1
+
+- Open Page Query on the active tab with **Command + Shift + Y** on Mac or **Ctrl + Shift + Y** on Windows, Linux, and ChromeOS. Customize it at `chrome://extensions/shortcuts`.
+
 ## v1.11.0
 
 - Assessment now turns answers into flashcards. Open **Review** to test yourself, repeat tricky cards, and track your progress. Cards stay in the open panel and use the answers and screenshots already there.

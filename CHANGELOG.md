@@ -1,5 +1,9 @@
 # Page Query changelog
 
+## v1.11.0
+
+- Assessment now turns answers into flashcards. Open **Review** to test yourself, repeat tricky cards, and track your progress. Cards stay in the open panel and use the answers and screenshots already there.
+
 ## v1.10.8
 
 - The macOS relay launcher now starts the relay in the background and at login. Terminal can be closed after setup, and existing pairings and sign-ins are kept.

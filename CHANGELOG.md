@@ -1,5 +1,9 @@
 # Page Query changelog
 
+## v1.11.2
+
+- Fixed false incomplete-question warnings caused by hidden labels and crossed-out choice controls. Page Query can now verify AP Classroom questions in a screenshot when a clickable layer covers the text or the choice layout is unfamiliar.
+
 ## v1.11.1
 
 - Open Page Query on the active tab with **Command + Shift + Y** on Mac or **Ctrl + Shift + Y** on Windows, Linux, and ChromeOS. Customize it at `chrome://extensions/shortcuts`.

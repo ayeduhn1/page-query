@@ -1,5 +1,10 @@
 # Page Query changelog
 
+## v1.12.0
+
+- **Practice** turns saved answers into an interactive quiz. Pick a choice, see feedback and revisit missed cards. The round summary shows your first-try score and counts self-rated flashcards separately.
+- Try a built-in three-question space quiz from the opening screen. Practice runs locally without new screenshots or relay requests.
+
 ## v1.11.3
 
 - Removed the **Retry with screenshot** button from answer cards. Use **Answer** again to capture the current view.

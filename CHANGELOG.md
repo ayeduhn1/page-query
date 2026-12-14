@@ -1,5 +1,11 @@
 # Page Query changelog
 
+## v1.13.0
+
+- Preview the screenshot during the hover countdown. Move away to cancel or turn previews off in Settings.
+- If detection misses a question, drag around it in the panel and confirm the crop. Only the selection is sent.
+- Expand **Ask a follow-up** on an answer to continue that conversation. Settings now shows your current keyboard shortcut and opens Chrome’s shortcut editor.
+
 ## v1.12.0
 
 - **Practice** turns saved answers into an interactive quiz. Pick a choice, see feedback and revisit missed cards. The round summary shows your first-try score and counts self-rated flashcards separately.

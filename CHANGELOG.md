@@ -1,5 +1,11 @@
 # Page Query changelog
 
+## v1.14.0
+
+[Download v1.14.0 ZIP](Page-Query-v1.14.0.zip)
+
+- Search questions and answers in the open panel. Matching cards appear as you type with the search terms highlighted. Press Enter to jump to the first match or Escape to return to your previous spot.
+
 ## v1.13.1
 
 [Download v1.13.1 ZIP](Page-Query-v1.13.1.zip)

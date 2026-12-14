@@ -1,5 +1,9 @@
 # Page Query changelog
 
+## v1.11.3
+
+- Removed the **Retry with screenshot** button from answer cards. Use **Answer** again to capture the current view.
+
 ## v1.11.2
 
 - Fixed false incomplete-question warnings caused by hidden labels and crossed-out choice controls. Page Query can now verify AP Classroom questions in a screenshot when a clickable layer covers the text or the choice layout is unfamiliar.

@@ -1,5 +1,11 @@
 # Page Query changelog
 
+## v1.13.1
+
+[Download v1.13.1 ZIP](Page-Query-v1.13.1.zip)
+
+- Press **Command + Shift + Y** on Mac or **Ctrl + Shift + Y** on Windows, Linux and ChromeOS to open Page Query. Press it again to close the panel in that window. The toolbar icon also toggles the panel.
+
 ## v1.13.0
 
 [Download v1.13.0 ZIP](Page-Query-v1.13.0.zip)

@@ -54,6 +54,13 @@ Install these on the computer that will run the relay. Page matching works witho
 
 If Page Query can’t connect, check that the relay is running and use the pairing code it prints. If you move or update the extension folder, start the relay again from that folder.
 
+
+### If ChatGPT asks you to upgrade
+
+Page Query uses OpenAI’s sign-in flow for locally hosted apps. OpenAI’s developer guide lists eligible Plus and Pro accounts for this flow. ChatGPT Business can share plan usage with participating apps, subject to workspace permissions, and Business access for the Page Query relay has not been verified. [OpenAI developer quickstart](https://developers.openai.com/siwc/quickstart) · [OpenAI Business plan usage guide](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites#use-your-chatgpt-business-plan-in-other-apps)
+
+If you have a Business workspace, check which account and workspace the sign-in page selected. If it offers your Business workspace but still asks for an upgrade, ask your administrator whether Page Query appears under **Admin Console → Tenant settings → External access** and whether **Use ChatGPT plan** is allowed for it. You can use Page matching or supported on-device AI while checking relay access.
+
 ## Update an installed copy
 
 Download and unzip the latest ZIP, replace the files in your existing `page-query` folder, then click **Reload** on the Page Query card at `chrome://extensions`.

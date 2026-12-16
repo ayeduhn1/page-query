@@ -1,5 +1,11 @@
 # Page Query changelog
 
+## v1.16.2
+
+[Download v1.16.2 ZIP](Page-Query-v1.16.2.zip)
+
+- Online Answer now checks the full visible tab when the page layout suggests a question is clipped or a graph or passage might be in another column. Click and hover use the same capture area. The screenshot reader still skips questions with missing choices or figures.
+
 ## v1.16.1
 
 [Download v1.16.1 ZIP](Page-Query-v1.16.1.zip)

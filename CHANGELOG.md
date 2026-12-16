@@ -1,5 +1,12 @@
 # Page Query changelog
 
+## v1.15.0
+
+[Download v1.15.0 ZIP](Page-Query-v1.15.0.zip)
+
+- Press buttons for subtle feedback, slide between modes, and expand follow-ups, excerpts, and screenshots in place. Compact actions reveal labels on hover or keyboard focus and keep them visible on touchscreens.
+- Practice cards slide with your navigation. Search and practice counts update smoothly. Quick reversals respond immediately, and the panel respects reduced motion.
+
 ## v1.14.0
 
 [Download v1.14.0 ZIP](Page-Query-v1.14.0.zip)

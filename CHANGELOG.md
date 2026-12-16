@@ -1,5 +1,11 @@
 # Page Query changelog
 
+## v1.16.0
+
+[Download v1.16.0 ZIP](Page-Query-v1.16.0.zip)
+
+- Capture long questions in up to six parts with **Select area**. Scroll between captures, remove unwanted selections, and send the parts together as one image. The answer preview shows the combined screenshot.
+
 ## v1.15.0
 
 [Download v1.15.0 ZIP](Page-Query-v1.15.0.zip)

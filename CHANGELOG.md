@@ -1,5 +1,13 @@
 # Page Query changelog
 
+## v1.16.1
+
+[Download v1.16.1 ZIP](Page-Query-v1.16.1.zip)
+
+- Online area selections now handle shared graphs and multiple questions together. Complete questions get separate cards, even when neighboring questions are cut off.
+- Rapid screenshot requests are spaced out and automatically retried if Chrome temporarily limits captures.
+- The local relay starts without waiting for a hostname lookup.
+
 ## v1.16.0
 
 [Download v1.16.0 ZIP](Page-Query-v1.16.0.zip)

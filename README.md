@@ -31,9 +31,13 @@ Install these on the computer that will run the relay. Page matching works witho
 
 **Windows**
 
-1. Download and run the **Python Install Manager**. Open PowerShell, run `py install default`, then check with `py -3 --version`. If `py -3 --version` already reports Python 3, you can skip the install. [Python downloads for Windows](https://www.python.org/downloads/windows/) · [Python Install Manager guide](https://docs.python.org/3/using/windows.html)
-2. In PowerShell, run `winget install --id ShiningLight.OpenSSL.Light --exact --source winget`. Close and reopen PowerShell, then run `openssl version`. [WinGet package](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShiningLight/OpenSSL/Light)
-3. If PowerShell can’t find `openssl`, search Start for **Edit environment variables for your account**. Edit **Path** under **User variables**, then add the folder containing `openssl.exe`, usually `C:\Program Files\OpenSSL-Win64\bin`. Reopen PowerShell and run `openssl version` again.
+
+1. Open PowerShell and run `py -3 --version`. If it reports Python 3, continue to OpenSSL. Otherwise, install the **Python Install Manager**, open a new PowerShell window, and run `py install default`. Then check with `py -3 --version`. [Python downloads for Windows](https://www.python.org/downloads/windows/) · [Python Install Manager guide](https://docs.python.org/3/using/windows.html)
+2. Run `openssl version`. If OpenSSL is missing, install it with `winget install --id ShiningLight.OpenSSL.Light --exact --source winget`. Fully close and reopen Windows Terminal or PowerShell, then run `openssl version` again. [WinGet package](https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/ShiningLight/OpenSSL/Light)
+3. If either command is still unrecognized after installation, search Start for **Edit environment variables for your account**. Under **User variables**, select **Path → Edit → New**. Add the missing entry without removing existing entries.
+   - For `py`, add `%LOCALAPPDATA%\Microsoft\WindowsApps`. This is the folder where Windows exposes the Python launcher. [Python launcher troubleshooting](https://docs.python.org/3/using/windows.html#troubleshooting)
+   - For `openssl`, add the folder that contains `openssl.exe`, typically `C:\Program Files\OpenSSL-Win64\bin`.
+4. Fully close and reopen Windows Terminal or PowerShell. Run `py install default` if you installed the Python manager but haven’t installed Python yet. Confirm both `py -3 --version` and `openssl version` work.
 
 **Linux**
 
@@ -44,13 +48,26 @@ Install these on the computer that will run the relay. Page matching works witho
 ### Start and pair the relay
 
 1. **Start the relay.** On macOS, double-click `Start OpenAI Relay.command` in the extracted `page-query` folder. Once it confirms that the relay is running, you can close Terminal. On Windows or Linux, make sure the `openssl` command is available, open a terminal in the extracted folder, and run:
-   - **Windows:** `py -3 -B relay/openai_relay.py`
+   - **Windows:** In File Explorer, open the extracted `page-query` folder containing `manifest.json` and the `relay` subfolder. Copy its full path from the address bar. In PowerShell, replace the example path below with the copied path and run both lines.
+
+     ```powershell
+     Set-Location -LiteralPath "C:\path\to\page-query"
+     py -3 -B relay/openai_relay.py
+     ```
+
+     If Python says **No such file or directory**, run `Test-Path .\relay\openai_relay.py`. If it returns `False`, use `Set-Location` to enter the inner `page-query` folder and try again.
    - **Linux:** `python3 -B relay/openai_relay.py`
 
    Leave that terminal running on Windows or Linux.
 2. **Pair the extension.** In Page Query, open **Settings → Online answers**. Enter the pairing code printed by the relay on this computer and click **Connect relay**. If Chrome asks, allow Page Query to connect to `127.0.0.1`.
 3. **Sign in.** Click **Continue with ChatGPT**, sign into your account, and approve **ChatGPT plan usage**. Then return to Page Query.
 4. **Try it.** In **Assessment** mode, bring a full practice question into view and click **Answer**. The footer shows **Screenshot to ChatGPT** when the connection is active. Online answers send a screenshot of the question or the visible tab to ChatGPT.
+
+### What the 127.0.0.1 permission does
+
+`127.0.0.1` is the address of the computer running Chrome. When you click **Connect relay**, Page Query uses `http://127.0.0.1:17343` to send the pairing code to the Python relay and check its connection status. The relay listens on that computer only. Pairing does not send a screenshot to OpenAI.
+
+Once you enable online answers and request an answer, the extension sends the question and any attached screenshot to the local relay. The relay then sends that answer request to OpenAI over HTTPS. If you deny the Chrome permission, the extension cannot pair with the relay. Local Page matching still works.
 
 If Page Query can’t connect, check that the relay is running and use the pairing code it prints. If you move or update the extension folder, start the relay again from that folder.
 

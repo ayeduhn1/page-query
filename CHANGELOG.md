@@ -1,5 +1,12 @@
 # Page Query changelog
 
+## v1.16.3
+
+[Download v1.16.3 ZIP](Page-Query-v1.16.3.zip)
+
+- If a question is incomplete, the existing **Select area** button expands so you can find it immediately.
+- Screenshot selection shows how many parts are saved, emphasizes the next capture, and removes a part only when you use its × button. Clearer error messages and keyboard guidance make it easier to retry.
+
 ## v1.16.2
 
 [Download v1.16.2 ZIP](Page-Query-v1.16.2.zip)

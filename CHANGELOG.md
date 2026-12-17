@@ -1,5 +1,11 @@
 # Page Query changelog
 
+## v1.16.4
+
+[Download v1.16.4 ZIP](Page-Query-v1.16.4.zip)
+
+- Appearance and ChatGPT model menus now match the panel theme, mark the selected option and offer larger touch targets. Appearance includes color swatches, and long model names wrap in narrow panels.
+
 ## v1.16.3
 
 [Download v1.16.3 ZIP](Page-Query-v1.16.3.zip)
